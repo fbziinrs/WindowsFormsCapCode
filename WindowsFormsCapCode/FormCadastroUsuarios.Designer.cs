@@ -113,7 +113,7 @@
             // 
             // textBox4
             // 
-            this.textBox4.Location = new System.Drawing.Point(25, 156);
+            this.textBox4.Location = new System.Drawing.Point(27, 157);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(100, 20);
             this.textBox4.TabIndex = 7;
@@ -130,7 +130,7 @@
             // 
             // textBox5
             // 
-            this.textBox5.Location = new System.Drawing.Point(25, 195);
+            this.textBox5.Location = new System.Drawing.Point(27, 196);
             this.textBox5.Name = "textBox5";
             this.textBox5.Size = new System.Drawing.Size(100, 20);
             this.textBox5.TabIndex = 9;
@@ -139,7 +139,7 @@
             // 
             this.lblTipoSanguineo.AutoSize = true;
             this.lblTipoSanguineo.ForeColor = System.Drawing.Color.White;
-            this.lblTipoSanguineo.Location = new System.Drawing.Point(22, 179);
+            this.lblTipoSanguineo.Location = new System.Drawing.Point(24, 180);
             this.lblTipoSanguineo.Name = "lblTipoSanguineo";
             this.lblTipoSanguineo.Size = new System.Drawing.Size(82, 13);
             this.lblTipoSanguineo.TabIndex = 10;
@@ -149,7 +149,7 @@
             // 
             this.lblCPF.AutoSize = true;
             this.lblCPF.ForeColor = System.Drawing.Color.White;
-            this.lblCPF.Location = new System.Drawing.Point(22, 218);
+            this.lblCPF.Location = new System.Drawing.Point(24, 219);
             this.lblCPF.Name = "lblCPF";
             this.lblCPF.Size = new System.Drawing.Size(27, 13);
             this.lblCPF.TabIndex = 11;
@@ -157,7 +157,7 @@
             // 
             // textBox6
             // 
-            this.textBox6.Location = new System.Drawing.Point(23, 234);
+            this.textBox6.Location = new System.Drawing.Point(25, 235);
             this.textBox6.Name = "textBox6";
             this.textBox6.Size = new System.Drawing.Size(100, 20);
             this.textBox6.TabIndex = 12;
@@ -173,7 +173,7 @@
             // 
             this.lblEmail.AutoSize = true;
             this.lblEmail.ForeColor = System.Drawing.Color.White;
-            this.lblEmail.Location = new System.Drawing.Point(22, 257);
+            this.lblEmail.Location = new System.Drawing.Point(24, 258);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(32, 13);
             this.lblEmail.TabIndex = 14;
@@ -200,7 +200,7 @@
             // 
             this.lblAlergias.AutoSize = true;
             this.lblAlergias.ForeColor = System.Drawing.Color.White;
-            this.lblAlergias.Location = new System.Drawing.Point(210, 23);
+            this.lblAlergias.Location = new System.Drawing.Point(329, 23);
             this.lblAlergias.Name = "lblAlergias";
             this.lblAlergias.Size = new System.Drawing.Size(44, 13);
             this.lblAlergias.TabIndex = 17;
@@ -208,14 +208,14 @@
             // 
             // textBox9
             // 
-            this.textBox9.Location = new System.Drawing.Point(213, 39);
+            this.textBox9.Location = new System.Drawing.Point(332, 39);
             this.textBox9.Name = "textBox9";
             this.textBox9.Size = new System.Drawing.Size(100, 20);
             this.textBox9.TabIndex = 18;
             // 
             // textBox10
             // 
-            this.textBox10.Location = new System.Drawing.Point(213, 78);
+            this.textBox10.Location = new System.Drawing.Point(332, 78);
             this.textBox10.Name = "textBox10";
             this.textBox10.Size = new System.Drawing.Size(100, 20);
             this.textBox10.TabIndex = 19;
@@ -224,7 +224,7 @@
             // 
             this.lblMedicamentos.AutoSize = true;
             this.lblMedicamentos.ForeColor = System.Drawing.Color.White;
-            this.lblMedicamentos.Location = new System.Drawing.Point(210, 62);
+            this.lblMedicamentos.Location = new System.Drawing.Point(329, 62);
             this.lblMedicamentos.Name = "lblMedicamentos";
             this.lblMedicamentos.Size = new System.Drawing.Size(76, 13);
             this.lblMedicamentos.TabIndex = 20;
