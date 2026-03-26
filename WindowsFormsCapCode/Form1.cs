@@ -17,6 +17,13 @@ namespace WindowsFormsCapCode
             InitializeComponent();
         }
 
-      
+        private void btnEntrar_Click(object sender, EventArgs e)
+        {
+            FormMenu formMenu = new FormMenu(); 
+            formMenu.Show();
+
+            this.Hide();
+
+        }
     }
 }

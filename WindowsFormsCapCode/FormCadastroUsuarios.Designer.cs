@@ -49,18 +49,22 @@
             this.textBox9 = new System.Windows.Forms.TextBox();
             this.textBox10 = new System.Windows.Forms.TextBox();
             this.lblMedicamentos = new System.Windows.Forms.Label();
+            this.btnCadastrar = new System.Windows.Forms.Button();
+            this.btnLimpar = new System.Windows.Forms.Button();
+            this.btnSalvar = new System.Windows.Forms.Button();
+            this.btnVoltar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(25, 39);
+            this.textBox1.Location = new System.Drawing.Point(10, 73);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(100, 20);
             this.textBox1.TabIndex = 0;
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(25, 78);
+            this.textBox2.Location = new System.Drawing.Point(10, 112);
             this.textBox2.Name = "textBox2";
             this.textBox2.Size = new System.Drawing.Size(100, 20);
             this.textBox2.TabIndex = 1;
@@ -69,7 +73,7 @@
             // 
             this.lblNome.AutoSize = true;
             this.lblNome.ForeColor = System.Drawing.Color.White;
-            this.lblNome.Location = new System.Drawing.Point(22, 23);
+            this.lblNome.Location = new System.Drawing.Point(7, 57);
             this.lblNome.Name = "lblNome";
             this.lblNome.Size = new System.Drawing.Size(35, 13);
             this.lblNome.TabIndex = 2;
@@ -88,7 +92,7 @@
             // 
             this.lblSobrenome.AutoSize = true;
             this.lblSobrenome.ForeColor = System.Drawing.Color.White;
-            this.lblSobrenome.Location = new System.Drawing.Point(22, 62);
+            this.lblSobrenome.Location = new System.Drawing.Point(7, 96);
             this.lblSobrenome.Name = "lblSobrenome";
             this.lblSobrenome.Size = new System.Drawing.Size(63, 13);
             this.lblSobrenome.TabIndex = 4;
@@ -96,7 +100,7 @@
             // 
             // textBox3
             // 
-            this.textBox3.Location = new System.Drawing.Point(25, 117);
+            this.textBox3.Location = new System.Drawing.Point(10, 151);
             this.textBox3.Name = "textBox3";
             this.textBox3.Size = new System.Drawing.Size(100, 20);
             this.textBox3.TabIndex = 5;
@@ -105,7 +109,7 @@
             // 
             this.lblNumeroTel.AutoSize = true;
             this.lblNumeroTel.ForeColor = System.Drawing.Color.White;
-            this.lblNumeroTel.Location = new System.Drawing.Point(22, 101);
+            this.lblNumeroTel.Location = new System.Drawing.Point(7, 135);
             this.lblNumeroTel.Name = "lblNumeroTel";
             this.lblNumeroTel.Size = new System.Drawing.Size(79, 13);
             this.lblNumeroTel.TabIndex = 6;
@@ -113,7 +117,7 @@
             // 
             // textBox4
             // 
-            this.textBox4.Location = new System.Drawing.Point(27, 157);
+            this.textBox4.Location = new System.Drawing.Point(12, 191);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(100, 20);
             this.textBox4.TabIndex = 7;
@@ -122,7 +126,7 @@
             // 
             this.lblDataDeNacimento.AutoSize = true;
             this.lblDataDeNacimento.ForeColor = System.Drawing.Color.White;
-            this.lblDataDeNacimento.Location = new System.Drawing.Point(22, 140);
+            this.lblDataDeNacimento.Location = new System.Drawing.Point(7, 174);
             this.lblDataDeNacimento.Name = "lblDataDeNacimento";
             this.lblDataDeNacimento.Size = new System.Drawing.Size(101, 13);
             this.lblDataDeNacimento.TabIndex = 8;
@@ -130,7 +134,7 @@
             // 
             // textBox5
             // 
-            this.textBox5.Location = new System.Drawing.Point(27, 196);
+            this.textBox5.Location = new System.Drawing.Point(12, 230);
             this.textBox5.Name = "textBox5";
             this.textBox5.Size = new System.Drawing.Size(100, 20);
             this.textBox5.TabIndex = 9;
@@ -139,7 +143,7 @@
             // 
             this.lblTipoSanguineo.AutoSize = true;
             this.lblTipoSanguineo.ForeColor = System.Drawing.Color.White;
-            this.lblTipoSanguineo.Location = new System.Drawing.Point(24, 180);
+            this.lblTipoSanguineo.Location = new System.Drawing.Point(9, 214);
             this.lblTipoSanguineo.Name = "lblTipoSanguineo";
             this.lblTipoSanguineo.Size = new System.Drawing.Size(82, 13);
             this.lblTipoSanguineo.TabIndex = 10;
@@ -149,7 +153,7 @@
             // 
             this.lblCPF.AutoSize = true;
             this.lblCPF.ForeColor = System.Drawing.Color.White;
-            this.lblCPF.Location = new System.Drawing.Point(24, 219);
+            this.lblCPF.Location = new System.Drawing.Point(318, 137);
             this.lblCPF.Name = "lblCPF";
             this.lblCPF.Size = new System.Drawing.Size(27, 13);
             this.lblCPF.TabIndex = 11;
@@ -157,14 +161,14 @@
             // 
             // textBox6
             // 
-            this.textBox6.Location = new System.Drawing.Point(25, 235);
+            this.textBox6.Location = new System.Drawing.Point(319, 153);
             this.textBox6.Name = "textBox6";
             this.textBox6.Size = new System.Drawing.Size(100, 20);
             this.textBox6.TabIndex = 12;
             // 
             // textBox7
             // 
-            this.textBox7.Location = new System.Drawing.Point(23, 273);
+            this.textBox7.Location = new System.Drawing.Point(317, 191);
             this.textBox7.Name = "textBox7";
             this.textBox7.Size = new System.Drawing.Size(100, 20);
             this.textBox7.TabIndex = 13;
@@ -173,7 +177,7 @@
             // 
             this.lblEmail.AutoSize = true;
             this.lblEmail.ForeColor = System.Drawing.Color.White;
-            this.lblEmail.Location = new System.Drawing.Point(24, 258);
+            this.lblEmail.Location = new System.Drawing.Point(318, 176);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(32, 13);
             this.lblEmail.TabIndex = 14;
@@ -183,7 +187,7 @@
             // 
             this.lblCondição.AutoSize = true;
             this.lblCondição.ForeColor = System.Drawing.Color.White;
-            this.lblCondição.Location = new System.Drawing.Point(22, 296);
+            this.lblCondição.Location = new System.Drawing.Point(316, 214);
             this.lblCondição.Name = "lblCondição";
             this.lblCondição.Size = new System.Drawing.Size(90, 13);
             this.lblCondição.TabIndex = 15;
@@ -191,7 +195,7 @@
             // 
             // textBox8
             // 
-            this.textBox8.Location = new System.Drawing.Point(23, 312);
+            this.textBox8.Location = new System.Drawing.Point(317, 230);
             this.textBox8.Name = "textBox8";
             this.textBox8.Size = new System.Drawing.Size(100, 20);
             this.textBox8.TabIndex = 16;
@@ -200,7 +204,7 @@
             // 
             this.lblAlergias.AutoSize = true;
             this.lblAlergias.ForeColor = System.Drawing.Color.White;
-            this.lblAlergias.Location = new System.Drawing.Point(329, 23);
+            this.lblAlergias.Location = new System.Drawing.Point(314, 57);
             this.lblAlergias.Name = "lblAlergias";
             this.lblAlergias.Size = new System.Drawing.Size(44, 13);
             this.lblAlergias.TabIndex = 17;
@@ -208,14 +212,14 @@
             // 
             // textBox9
             // 
-            this.textBox9.Location = new System.Drawing.Point(332, 39);
+            this.textBox9.Location = new System.Drawing.Point(317, 73);
             this.textBox9.Name = "textBox9";
             this.textBox9.Size = new System.Drawing.Size(100, 20);
             this.textBox9.TabIndex = 18;
             // 
             // textBox10
             // 
-            this.textBox10.Location = new System.Drawing.Point(332, 78);
+            this.textBox10.Location = new System.Drawing.Point(317, 112);
             this.textBox10.Name = "textBox10";
             this.textBox10.Size = new System.Drawing.Size(100, 20);
             this.textBox10.TabIndex = 19;
@@ -224,11 +228,48 @@
             // 
             this.lblMedicamentos.AutoSize = true;
             this.lblMedicamentos.ForeColor = System.Drawing.Color.White;
-            this.lblMedicamentos.Location = new System.Drawing.Point(329, 62);
+            this.lblMedicamentos.Location = new System.Drawing.Point(314, 96);
             this.lblMedicamentos.Name = "lblMedicamentos";
             this.lblMedicamentos.Size = new System.Drawing.Size(76, 13);
             this.lblMedicamentos.TabIndex = 20;
             this.lblMedicamentos.Text = "Medicamentos";
+            // 
+            // btnCadastrar
+            // 
+            this.btnCadastrar.Location = new System.Drawing.Point(10, 299);
+            this.btnCadastrar.Name = "btnCadastrar";
+            this.btnCadastrar.Size = new System.Drawing.Size(75, 23);
+            this.btnCadastrar.TabIndex = 21;
+            this.btnCadastrar.Text = "Cadastrar";
+            this.btnCadastrar.UseVisualStyleBackColor = true;
+            // 
+            // btnLimpar
+            // 
+            this.btnLimpar.Location = new System.Drawing.Point(175, 299);
+            this.btnLimpar.Name = "btnLimpar";
+            this.btnLimpar.Size = new System.Drawing.Size(75, 23);
+            this.btnLimpar.TabIndex = 22;
+            this.btnLimpar.Text = "Limpar";
+            this.btnLimpar.UseVisualStyleBackColor = true;
+            // 
+            // btnSalvar
+            // 
+            this.btnSalvar.Location = new System.Drawing.Point(344, 299);
+            this.btnSalvar.Name = "btnSalvar";
+            this.btnSalvar.Size = new System.Drawing.Size(75, 23);
+            this.btnSalvar.TabIndex = 23;
+            this.btnSalvar.Text = "Salvar";
+            this.btnSalvar.UseVisualStyleBackColor = true;
+            // 
+            // btnVoltar
+            // 
+            this.btnVoltar.Location = new System.Drawing.Point(14, 12);
+            this.btnVoltar.Name = "btnVoltar";
+            this.btnVoltar.Size = new System.Drawing.Size(75, 23);
+            this.btnVoltar.TabIndex = 78;
+            this.btnVoltar.Text = "Voltar";
+            this.btnVoltar.UseVisualStyleBackColor = true;
+            this.btnVoltar.Click += new System.EventHandler(this.btnVoltar_Click);
             // 
             // FormCadastroUsuarios
             // 
@@ -236,6 +277,10 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(62)))), ((int)(((byte)(84)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnVoltar);
+            this.Controls.Add(this.btnSalvar);
+            this.Controls.Add(this.btnLimpar);
+            this.Controls.Add(this.btnCadastrar);
             this.Controls.Add(this.lblMedicamentos);
             this.Controls.Add(this.textBox10);
             this.Controls.Add(this.textBox9);
@@ -287,5 +332,9 @@
         private System.Windows.Forms.TextBox textBox9;
         private System.Windows.Forms.TextBox textBox10;
         private System.Windows.Forms.Label lblMedicamentos;
+        private System.Windows.Forms.Button btnCadastrar;
+        private System.Windows.Forms.Button btnLimpar;
+        private System.Windows.Forms.Button btnSalvar;
+        private System.Windows.Forms.Button btnVoltar;
     }
 }
