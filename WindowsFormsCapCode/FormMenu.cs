@@ -40,7 +40,7 @@ namespace WindowsFormsCapCode
      
         private void consultaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            FormConsulta formConsulta = new FormConsulta();
+            FormConsultaUsuario formConsulta = new FormConsultaUsuario();
             formConsulta.ShowDialog();
         }
         private void relatoriosToolStripMenuItem_Click(object sender, EventArgs e)
@@ -55,6 +55,28 @@ namespace WindowsFormsCapCode
             formQRcodes.ShowDialog();    
         }
 
-    
+        private void usuariosToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FormConsultaUsuario formConsultaUsuario = new FormConsultaUsuario();
+            formConsultaUsuario.ShowDialog();
+        }
+
+        private void produtosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FormConsultaProduto formConsultaProduto = new FormConsultaProduto();
+            formConsultaProduto.ShowDialog();
+        }
+
+        private void qRcodesToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FormConsultaQRcodes formConsultaQRcodes = new FormConsultaQRcodes();
+            formConsultaQRcodes.ShowDialog();
+        }
+
+        private void fornecedoresToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FormConsultaFornecedores formConsultaFornecedores = new FormConsultaFornecedores();
+            formConsultaFornecedores.ShowDialog();
+        }
     }
 }

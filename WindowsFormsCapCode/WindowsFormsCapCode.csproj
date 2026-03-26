@@ -58,11 +58,29 @@
     <Compile Include="FormCadastroUsuarios.Designer.cs">
       <DependentUpon>FormCadastroUsuarios.cs</DependentUpon>
     </Compile>
-    <Compile Include="FormConsulta.cs">
+    <Compile Include="FormConsultaFornecedores.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormConsulta.Designer.cs">
-      <DependentUpon>FormConsulta.cs</DependentUpon>
+    <Compile Include="FormConsultaFornecedores.Designer.cs">
+      <DependentUpon>FormConsultaFornecedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConsultaProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConsultaProduto.Designer.cs">
+      <DependentUpon>FormConsultaProduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConsultaQRcodes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConsultaQRcodes.Designer.cs">
+      <DependentUpon>FormConsultaQRcodes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConsultaUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConsultaUsuario.Designer.cs">
+      <DependentUpon>FormConsultaUsuario.cs</DependentUpon>
     </Compile>
     <Compile Include="FormEstoque.cs">
       <SubType>Form</SubType>
@@ -108,8 +126,17 @@
     <EmbeddedResource Include="FormCadastroUsuarios.resx">
       <DependentUpon>FormCadastroUsuarios.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FormConsulta.resx">
-      <DependentUpon>FormConsulta.cs</DependentUpon>
+    <EmbeddedResource Include="FormConsultaFornecedores.resx">
+      <DependentUpon>FormConsultaFornecedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConsultaProduto.resx">
+      <DependentUpon>FormConsultaProduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConsultaQRcodes.resx">
+      <DependentUpon>FormConsultaQRcodes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConsultaUsuario.resx">
+      <DependentUpon>FormConsultaUsuario.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormEstoque.resx">
       <DependentUpon>FormEstoque.cs</DependentUpon>

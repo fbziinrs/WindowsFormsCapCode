@@ -39,15 +39,10 @@
             this.consultaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.usuariosToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.produtosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.relatoriosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.estoqueToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.qRcodesToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.fornecedoresToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.usuariosToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.produtosToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.estoqueToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.qRcodesToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.relatoriosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
@@ -113,7 +108,6 @@
             this.consultaToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.usuariosToolStripMenuItem1,
             this.produtosToolStripMenuItem,
-            this.estoqueToolStripMenuItem1,
             this.qRcodesToolStripMenuItem1,
             this.fornecedoresToolStripMenuItem1});
             this.consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
@@ -126,20 +120,31 @@
             this.usuariosToolStripMenuItem1.Name = "usuariosToolStripMenuItem1";
             this.usuariosToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.usuariosToolStripMenuItem1.Text = "Usuarios";
+            this.usuariosToolStripMenuItem1.Click += new System.EventHandler(this.usuariosToolStripMenuItem1_Click);
             // 
             // produtosToolStripMenuItem
             // 
             this.produtosToolStripMenuItem.Name = "produtosToolStripMenuItem";
             this.produtosToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.produtosToolStripMenuItem.Text = "Produtos ";
+            this.produtosToolStripMenuItem.Click += new System.EventHandler(this.produtosToolStripMenuItem_Click);
+            // 
+            // qRcodesToolStripMenuItem1
+            // 
+            this.qRcodesToolStripMenuItem1.Name = "qRcodesToolStripMenuItem1";
+            this.qRcodesToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.qRcodesToolStripMenuItem1.Text = "QRcodes";
+            this.qRcodesToolStripMenuItem1.Click += new System.EventHandler(this.qRcodesToolStripMenuItem1_Click);
+            // 
+            // fornecedoresToolStripMenuItem1
+            // 
+            this.fornecedoresToolStripMenuItem1.Name = "fornecedoresToolStripMenuItem1";
+            this.fornecedoresToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.fornecedoresToolStripMenuItem1.Text = "Fornecedores";
+            this.fornecedoresToolStripMenuItem1.Click += new System.EventHandler(this.fornecedoresToolStripMenuItem1_Click);
             // 
             // relatoriosToolStripMenuItem
             // 
-            this.relatoriosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.usuariosToolStripMenuItem2,
-            this.produtosToolStripMenuItem1,
-            this.estoqueToolStripMenuItem2,
-            this.qRcodesToolStripMenuItem2});
             this.relatoriosToolStripMenuItem.Name = "relatoriosToolStripMenuItem";
             this.relatoriosToolStripMenuItem.Size = new System.Drawing.Size(71, 20);
             this.relatoriosToolStripMenuItem.Text = "Relatorios";
@@ -154,48 +159,6 @@
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 3;
             this.pictureBox2.TabStop = false;
-            // 
-            // estoqueToolStripMenuItem1
-            // 
-            this.estoqueToolStripMenuItem1.Name = "estoqueToolStripMenuItem1";
-            this.estoqueToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.estoqueToolStripMenuItem1.Text = "Estoque ";
-            // 
-            // qRcodesToolStripMenuItem1
-            // 
-            this.qRcodesToolStripMenuItem1.Name = "qRcodesToolStripMenuItem1";
-            this.qRcodesToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.qRcodesToolStripMenuItem1.Text = "QRcodes";
-            // 
-            // fornecedoresToolStripMenuItem1
-            // 
-            this.fornecedoresToolStripMenuItem1.Name = "fornecedoresToolStripMenuItem1";
-            this.fornecedoresToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.fornecedoresToolStripMenuItem1.Text = "Fornecedores";
-            // 
-            // usuariosToolStripMenuItem2
-            // 
-            this.usuariosToolStripMenuItem2.Name = "usuariosToolStripMenuItem2";
-            this.usuariosToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
-            this.usuariosToolStripMenuItem2.Text = "Usuarios";
-            // 
-            // produtosToolStripMenuItem1
-            // 
-            this.produtosToolStripMenuItem1.Name = "produtosToolStripMenuItem1";
-            this.produtosToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.produtosToolStripMenuItem1.Text = "Produtos";
-            // 
-            // estoqueToolStripMenuItem2
-            // 
-            this.estoqueToolStripMenuItem2.Name = "estoqueToolStripMenuItem2";
-            this.estoqueToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
-            this.estoqueToolStripMenuItem2.Text = "Estoque ";
-            // 
-            // qRcodesToolStripMenuItem2
-            // 
-            this.qRcodesToolStripMenuItem2.Name = "qRcodesToolStripMenuItem2";
-            this.qRcodesToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
-            this.qRcodesToolStripMenuItem2.Text = "QRcodes";
             // 
             // FormMenu
             // 
@@ -230,12 +193,7 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.ToolStripMenuItem usuariosToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem produtosToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem estoqueToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem qRcodesToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem fornecedoresToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem usuariosToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem produtosToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem estoqueToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem qRcodesToolStripMenuItem2;
     }
 }

@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace WindowsFormsCapCode
 {
-    public partial class FormConsulta : Form
+    public partial class FormConsultaProduto : Form
     {
-        public FormConsulta()
+        public FormConsultaProduto()
         {
             InitializeComponent();
         }

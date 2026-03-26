@@ -1,6 +1,6 @@
 ﻿namespace WindowsFormsCapCode
 {
-    partial class FormConsulta
+    partial class FormConsultaProduto
     {
         /// <summary>
         /// Required designer variable.
@@ -28,88 +28,88 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblNome = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
             this.lblCodigo = new System.Windows.Forms.Label();
+            this.lblNome = new System.Windows.Forms.Label();
             this.textBox2 = new System.Windows.Forms.TextBox();
+            this.textBox1 = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnDeletar = new System.Windows.Forms.Button();
             this.btnPesquisar = new System.Windows.Forms.Button();
             this.btnVoltar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // lblNome
-            // 
-            this.lblNome.AutoSize = true;
-            this.lblNome.ForeColor = System.Drawing.Color.White;
-            this.lblNome.Location = new System.Drawing.Point(9, 83);
-            this.lblNome.Name = "lblNome";
-            this.lblNome.Size = new System.Drawing.Size(35, 13);
-            this.lblNome.TabIndex = 59;
-            this.lblNome.Text = "Nome";
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(12, 99);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(176, 20);
-            this.textBox1.TabIndex = 58;
-            // 
             // lblCodigo
             // 
             this.lblCodigo.AutoSize = true;
             this.lblCodigo.ForeColor = System.Drawing.Color.White;
-            this.lblCodigo.Location = new System.Drawing.Point(9, 149);
+            this.lblCodigo.Location = new System.Drawing.Point(24, 66);
             this.lblCodigo.Name = "lblCodigo";
             this.lblCodigo.Size = new System.Drawing.Size(95, 13);
-            this.lblCodigo.TabIndex = 61;
+            this.lblCodigo.TabIndex = 48;
             this.lblCodigo.Text = "Codigo do Produto";
+            // 
+            // lblNome
+            // 
+            this.lblNome.AutoSize = true;
+            this.lblNome.ForeColor = System.Drawing.Color.White;
+            this.lblNome.Location = new System.Drawing.Point(19, 105);
+            this.lblNome.Name = "lblNome";
+            this.lblNome.Size = new System.Drawing.Size(35, 13);
+            this.lblNome.TabIndex = 47;
+            this.lblNome.Text = "Nome";
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(12, 165);
+            this.textBox2.Location = new System.Drawing.Point(24, 118);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(176, 20);
-            this.textBox2.TabIndex = 60;
+            this.textBox2.Size = new System.Drawing.Size(100, 20);
+            this.textBox2.TabIndex = 46;
+            // 
+            // textBox1
+            // 
+            this.textBox1.Location = new System.Drawing.Point(24, 82);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(100, 20);
+            this.textBox1.TabIndex = 45;
             // 
             // listBox1
             // 
             this.listBox1.BackColor = System.Drawing.Color.Gray;
             this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(580, 3);
+            this.listBox1.Location = new System.Drawing.Point(571, -4);
             this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(229, 459);
-            this.listBox1.TabIndex = 65;
+            this.listBox1.Size = new System.Drawing.Size(230, 459);
+            this.listBox1.TabIndex = 58;
             // 
             // btnDeletar
             // 
-            this.btnDeletar.Location = new System.Drawing.Point(113, 240);
+            this.btnDeletar.Location = new System.Drawing.Point(125, 300);
             this.btnDeletar.Name = "btnDeletar";
             this.btnDeletar.Size = new System.Drawing.Size(75, 23);
-            this.btnDeletar.TabIndex = 76;
+            this.btnDeletar.TabIndex = 80;
             this.btnDeletar.Text = "Deletar";
             this.btnDeletar.UseVisualStyleBackColor = true;
             // 
             // btnPesquisar
             // 
-            this.btnPesquisar.Location = new System.Drawing.Point(12, 240);
+            this.btnPesquisar.Location = new System.Drawing.Point(24, 300);
             this.btnPesquisar.Name = "btnPesquisar";
             this.btnPesquisar.Size = new System.Drawing.Size(75, 23);
-            this.btnPesquisar.TabIndex = 75;
+            this.btnPesquisar.TabIndex = 79;
             this.btnPesquisar.Text = "Pesquisar";
             this.btnPesquisar.UseVisualStyleBackColor = true;
             // 
             // btnVoltar
             // 
-            this.btnVoltar.Location = new System.Drawing.Point(12, 23);
+            this.btnVoltar.Location = new System.Drawing.Point(12, 12);
             this.btnVoltar.Name = "btnVoltar";
             this.btnVoltar.Size = new System.Drawing.Size(75, 23);
-            this.btnVoltar.TabIndex = 77;
+            this.btnVoltar.TabIndex = 81;
             this.btnVoltar.Text = "Voltar";
             this.btnVoltar.UseVisualStyleBackColor = true;
             this.btnVoltar.Click += new System.EventHandler(this.btnVoltar_Click);
             // 
-            // FormConsulta
+            // FormConsultaProduto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -120,11 +120,11 @@
             this.Controls.Add(this.btnPesquisar);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.lblCodigo);
-            this.Controls.Add(this.textBox2);
             this.Controls.Add(this.lblNome);
+            this.Controls.Add(this.textBox2);
             this.Controls.Add(this.textBox1);
-            this.Name = "FormConsulta";
-            this.Text = "FormConsulta";
+            this.Name = "FormConsultaProduto";
+            this.Text = "FormConsultaProduto";
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -132,10 +132,10 @@
 
         #endregion
 
-        private System.Windows.Forms.Label lblNome;
-        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label lblCodigo;
+        private System.Windows.Forms.Label lblNome;
         private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnDeletar;
         private System.Windows.Forms.Button btnPesquisar;
