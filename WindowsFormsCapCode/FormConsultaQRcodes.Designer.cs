@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNumeroI = new System.Windows.Forms.TextBox();
             this.lblNúmerodeIdentificação = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.cboStatus = new System.Windows.Forms.ComboBox();
             this.lblStatus = new System.Windows.Forms.Label();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnDeletar = new System.Windows.Forms.Button();
@@ -38,37 +38,39 @@
             this.btnVoltar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // textBox1
+            // txtNumeroI
             // 
-            this.textBox1.Location = new System.Drawing.Point(24, 97);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(157, 20);
-            this.textBox1.TabIndex = 6;
+            this.txtNumeroI.Location = new System.Drawing.Point(24, 97);
+            this.txtNumeroI.Name = "txtNumeroI";
+            this.txtNumeroI.Size = new System.Drawing.Size(157, 20);
+            this.txtNumeroI.TabIndex = 6;
             // 
             // lblNúmerodeIdentificação
             // 
             this.lblNúmerodeIdentificação.AutoSize = true;
+            this.lblNúmerodeIdentificação.ForeColor = System.Drawing.Color.White;
             this.lblNúmerodeIdentificação.Location = new System.Drawing.Point(21, 81);
             this.lblNúmerodeIdentificação.Name = "lblNúmerodeIdentificação";
             this.lblNúmerodeIdentificação.Size = new System.Drawing.Size(123, 13);
             this.lblNúmerodeIdentificação.TabIndex = 5;
             this.lblNúmerodeIdentificação.Text = "Número de Identificação";
             // 
-            // comboBox1
+            // cboStatus
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Items.AddRange(new object[] {
+            this.cboStatus.FormattingEnabled = true;
+            this.cboStatus.Items.AddRange(new object[] {
             "Ativo",
             "Inativo ",
             "Expirado"});
-            this.comboBox1.Location = new System.Drawing.Point(24, 138);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(158, 21);
-            this.comboBox1.TabIndex = 11;
+            this.cboStatus.Location = new System.Drawing.Point(24, 138);
+            this.cboStatus.Name = "cboStatus";
+            this.cboStatus.Size = new System.Drawing.Size(158, 21);
+            this.cboStatus.TabIndex = 11;
             // 
             // lblStatus
             // 
             this.lblStatus.AutoSize = true;
+            this.lblStatus.ForeColor = System.Drawing.Color.White;
             this.lblStatus.Location = new System.Drawing.Point(21, 124);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(37, 13);
@@ -122,9 +124,9 @@
             this.Controls.Add(this.btnDeletar);
             this.Controls.Add(this.btnPesquisar);
             this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.cboStatus);
             this.Controls.Add(this.lblStatus);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNumeroI);
             this.Controls.Add(this.lblNúmerodeIdentificação);
             this.Name = "FormConsultaQRcodes";
             this.Text = "FormConsultaQRcodes";
@@ -135,9 +137,9 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNumeroI;
         private System.Windows.Forms.Label lblNúmerodeIdentificação;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox cboStatus;
         private System.Windows.Forms.Label lblStatus;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnDeletar;

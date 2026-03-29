@@ -28,26 +28,27 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNome = new System.Windows.Forms.TextBox();
             this.lblNome = new System.Windows.Forms.Label();
             this.lblAssunto = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.txtAssunto = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnPesquisar = new System.Windows.Forms.Button();
             this.btnDeletar = new System.Windows.Forms.Button();
             this.btnVoltar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // textBox1
+            // txtNome
             // 
-            this.textBox1.Location = new System.Drawing.Point(28, 77);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(212, 20);
-            this.textBox1.TabIndex = 68;
+            this.txtNome.Location = new System.Drawing.Point(28, 77);
+            this.txtNome.Name = "txtNome";
+            this.txtNome.Size = new System.Drawing.Size(212, 20);
+            this.txtNome.TabIndex = 68;
             // 
             // lblNome
             // 
             this.lblNome.AutoSize = true;
+            this.lblNome.ForeColor = System.Drawing.Color.White;
             this.lblNome.Location = new System.Drawing.Point(25, 61);
             this.lblNome.Name = "lblNome";
             this.lblNome.Size = new System.Drawing.Size(35, 13);
@@ -57,21 +58,23 @@
             // lblAssunto
             // 
             this.lblAssunto.AutoSize = true;
+            this.lblAssunto.ForeColor = System.Drawing.Color.White;
             this.lblAssunto.Location = new System.Drawing.Point(25, 114);
             this.lblAssunto.Name = "lblAssunto";
             this.lblAssunto.Size = new System.Drawing.Size(45, 13);
             this.lblAssunto.TabIndex = 70;
             this.lblAssunto.Text = "Assunto";
             // 
-            // textBox2
+            // txtAssunto
             // 
-            this.textBox2.Location = new System.Drawing.Point(28, 130);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(212, 20);
-            this.textBox2.TabIndex = 71;
+            this.txtAssunto.Location = new System.Drawing.Point(28, 130);
+            this.txtAssunto.Name = "txtAssunto";
+            this.txtAssunto.Size = new System.Drawing.Size(212, 20);
+            this.txtAssunto.TabIndex = 71;
             // 
             // listBox1
             // 
+            this.listBox1.BackColor = System.Drawing.Color.Gray;
             this.listBox1.FormattingEnabled = true;
             this.listBox1.Location = new System.Drawing.Point(573, 4);
             this.listBox1.Name = "listBox1";
@@ -116,10 +119,10 @@
             this.Controls.Add(this.btnDeletar);
             this.Controls.Add(this.btnPesquisar);
             this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.txtAssunto);
             this.Controls.Add(this.lblAssunto);
             this.Controls.Add(this.lblNome);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNome);
             this.Name = "FormRelatorios";
             this.Text = "FormRelatorios";
             this.ResumeLayout(false);
@@ -128,10 +131,10 @@
         }
 
         #endregion
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNome;
         private System.Windows.Forms.Label lblNome;
         private System.Windows.Forms.Label lblAssunto;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox txtAssunto;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnPesquisar;
         private System.Windows.Forms.Button btnDeletar;

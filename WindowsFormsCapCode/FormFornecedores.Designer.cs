@@ -29,21 +29,21 @@
         private void InitializeComponent()
         {
             this.lblBairro = new System.Windows.Forms.Label();
-            this.textBox10 = new System.Windows.Forms.TextBox();
-            this.textBox9 = new System.Windows.Forms.TextBox();
+            this.txtMunicipio = new System.Windows.Forms.TextBox();
+            this.txtEndereço = new System.Windows.Forms.TextBox();
             this.lblMunicipio = new System.Windows.Forms.Label();
-            this.textBox8 = new System.Windows.Forms.TextBox();
+            this.txtNumeroT = new System.Windows.Forms.TextBox();
             this.lblEndereço = new System.Windows.Forms.Label();
             this.lblEmail = new System.Windows.Forms.Label();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.txtCEP = new System.Windows.Forms.TextBox();
             this.lblCEP = new System.Windows.Forms.Label();
             this.lblNumeroTel = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.txtBairro = new System.Windows.Forms.TextBox();
             this.lblCNPJ = new System.Windows.Forms.Label();
             this.lblNome = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNome = new System.Windows.Forms.TextBox();
+            this.txtCNPJ = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnSalvar = new System.Windows.Forms.Button();
             this.btnLimpar = new System.Windows.Forms.Button();
@@ -61,19 +61,19 @@
             this.lblBairro.TabIndex = 40;
             this.lblBairro.Text = "Bairro";
             // 
-            // textBox10
+            // txtMunicipio
             // 
-            this.textBox10.Location = new System.Drawing.Point(239, 140);
-            this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(100, 20);
-            this.textBox10.TabIndex = 39;
+            this.txtMunicipio.Location = new System.Drawing.Point(239, 140);
+            this.txtMunicipio.Name = "txtMunicipio";
+            this.txtMunicipio.Size = new System.Drawing.Size(153, 20);
+            this.txtMunicipio.TabIndex = 39;
             // 
-            // textBox9
+            // txtEndereço
             // 
-            this.textBox9.Location = new System.Drawing.Point(239, 101);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(100, 20);
-            this.textBox9.TabIndex = 38;
+            this.txtEndereço.Location = new System.Drawing.Point(239, 101);
+            this.txtEndereço.Name = "txtEndereço";
+            this.txtEndereço.Size = new System.Drawing.Size(153, 20);
+            this.txtEndereço.TabIndex = 38;
             // 
             // lblMunicipio
             // 
@@ -85,12 +85,12 @@
             this.lblMunicipio.TabIndex = 37;
             this.lblMunicipio.Text = "Municipio";
             // 
-            // textBox8
+            // txtNumeroT
             // 
-            this.textBox8.Location = new System.Drawing.Point(239, 218);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(100, 20);
-            this.textBox8.TabIndex = 36;
+            this.txtNumeroT.Location = new System.Drawing.Point(239, 218);
+            this.txtNumeroT.Name = "txtNumeroT";
+            this.txtNumeroT.Size = new System.Drawing.Size(153, 20);
+            this.txtNumeroT.TabIndex = 36;
             // 
             // lblEndereço
             // 
@@ -112,19 +112,19 @@
             this.lblEmail.TabIndex = 34;
             this.lblEmail.Text = "Email";
             // 
-            // textBox7
+            // txtEmail
             // 
-            this.textBox7.Location = new System.Drawing.Point(12, 176);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(100, 20);
-            this.textBox7.TabIndex = 33;
+            this.txtEmail.Location = new System.Drawing.Point(12, 176);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(167, 20);
+            this.txtEmail.TabIndex = 33;
             // 
-            // textBox6
+            // txtCEP
             // 
-            this.textBox6.Location = new System.Drawing.Point(11, 218);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(100, 20);
-            this.textBox6.TabIndex = 32;
+            this.txtCEP.Location = new System.Drawing.Point(11, 218);
+            this.txtCEP.Name = "txtCEP";
+            this.txtCEP.Size = new System.Drawing.Size(168, 20);
+            this.txtCEP.TabIndex = 32;
             // 
             // lblCEP
             // 
@@ -146,18 +146,19 @@
             this.lblNumeroTel.TabIndex = 26;
             this.lblNumeroTel.Text = "Numero De Tel";
             // 
-            // textBox3
+            // txtBairro
             // 
-            this.textBox3.Location = new System.Drawing.Point(239, 176);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 20);
-            this.textBox3.TabIndex = 25;
+            this.txtBairro.Location = new System.Drawing.Point(239, 176);
+            this.txtBairro.Name = "txtBairro";
+            this.txtBairro.Size = new System.Drawing.Size(153, 20);
+            this.txtBairro.TabIndex = 25;
             // 
             // lblCNPJ
             // 
             this.lblCNPJ.AutoSize = true;
+            this.lblCNPJ.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCNPJ.ForeColor = System.Drawing.Color.White;
-            this.lblCNPJ.Location = new System.Drawing.Point(14, 85);
+            this.lblCNPJ.Location = new System.Drawing.Point(12, 85);
             this.lblCNPJ.Name = "lblCNPJ";
             this.lblCNPJ.Size = new System.Drawing.Size(34, 13);
             this.lblCNPJ.TabIndex = 24;
@@ -173,25 +174,25 @@
             this.lblNome.TabIndex = 23;
             this.lblNome.Text = "Nome";
             // 
-            // textBox2
+            // txtNome
             // 
-            this.textBox2.Location = new System.Drawing.Point(14, 137);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 20);
-            this.textBox2.TabIndex = 22;
+            this.txtNome.Location = new System.Drawing.Point(14, 137);
+            this.txtNome.Name = "txtNome";
+            this.txtNome.Size = new System.Drawing.Size(165, 20);
+            this.txtNome.TabIndex = 22;
             // 
-            // textBox1
+            // txtCNPJ
             // 
-            this.textBox1.Location = new System.Drawing.Point(14, 101);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
-            this.textBox1.TabIndex = 21;
+            this.txtCNPJ.Location = new System.Drawing.Point(14, 101);
+            this.txtCNPJ.Name = "txtCNPJ";
+            this.txtCNPJ.Size = new System.Drawing.Size(165, 20);
+            this.txtCNPJ.TabIndex = 21;
             // 
             // listBox1
             // 
             this.listBox1.BackColor = System.Drawing.Color.Gray;
             this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(546, 6);
+            this.listBox1.Location = new System.Drawing.Point(550, 2);
             this.listBox1.Name = "listBox1";
             this.listBox1.Size = new System.Drawing.Size(252, 446);
             this.listBox1.TabIndex = 41;
@@ -245,21 +246,21 @@
             this.Controls.Add(this.btnCadastrar);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.lblBairro);
-            this.Controls.Add(this.textBox10);
-            this.Controls.Add(this.textBox9);
+            this.Controls.Add(this.txtMunicipio);
+            this.Controls.Add(this.txtEndereço);
             this.Controls.Add(this.lblMunicipio);
-            this.Controls.Add(this.textBox8);
+            this.Controls.Add(this.txtNumeroT);
             this.Controls.Add(this.lblEndereço);
             this.Controls.Add(this.lblEmail);
-            this.Controls.Add(this.textBox7);
-            this.Controls.Add(this.textBox6);
+            this.Controls.Add(this.txtEmail);
+            this.Controls.Add(this.txtCEP);
             this.Controls.Add(this.lblCEP);
             this.Controls.Add(this.lblNumeroTel);
-            this.Controls.Add(this.textBox3);
+            this.Controls.Add(this.txtBairro);
             this.Controls.Add(this.lblCNPJ);
             this.Controls.Add(this.lblNome);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNome);
+            this.Controls.Add(this.txtCNPJ);
             this.Name = "FormFornecedores";
             this.Text = "FormFornecedores";
             this.ResumeLayout(false);
@@ -270,21 +271,21 @@
         #endregion
 
         private System.Windows.Forms.Label lblBairro;
-        private System.Windows.Forms.TextBox textBox10;
-        private System.Windows.Forms.TextBox textBox9;
+        private System.Windows.Forms.TextBox txtMunicipio;
+        private System.Windows.Forms.TextBox txtEndereço;
         private System.Windows.Forms.Label lblMunicipio;
-        private System.Windows.Forms.TextBox textBox8;
+        private System.Windows.Forms.TextBox txtNumeroT;
         private System.Windows.Forms.Label lblEndereço;
         private System.Windows.Forms.Label lblEmail;
-        private System.Windows.Forms.TextBox textBox7;
-        private System.Windows.Forms.TextBox textBox6;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.TextBox txtCEP;
         private System.Windows.Forms.Label lblCEP;
         private System.Windows.Forms.Label lblNumeroTel;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox txtBairro;
         private System.Windows.Forms.Label lblCNPJ;
         private System.Windows.Forms.Label lblNome;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNome;
+        private System.Windows.Forms.TextBox txtCNPJ;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnSalvar;
         private System.Windows.Forms.Button btnLimpar;

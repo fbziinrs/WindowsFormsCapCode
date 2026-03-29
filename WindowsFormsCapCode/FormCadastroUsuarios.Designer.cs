@@ -59,14 +59,14 @@
             // 
             this.textBox1.Location = new System.Drawing.Point(10, 73);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
+            this.textBox1.Size = new System.Drawing.Size(155, 20);
             this.textBox1.TabIndex = 0;
             // 
             // textBox2
             // 
             this.textBox2.Location = new System.Drawing.Point(10, 112);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 20);
+            this.textBox2.Size = new System.Drawing.Size(155, 20);
             this.textBox2.TabIndex = 1;
             // 
             // lblNome
@@ -102,7 +102,7 @@
             // 
             this.textBox3.Location = new System.Drawing.Point(10, 151);
             this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 20);
+            this.textBox3.Size = new System.Drawing.Size(155, 20);
             this.textBox3.TabIndex = 5;
             // 
             // lblNumeroTel
@@ -119,7 +119,7 @@
             // 
             this.textBox4.Location = new System.Drawing.Point(12, 191);
             this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(100, 20);
+            this.textBox4.Size = new System.Drawing.Size(153, 20);
             this.textBox4.TabIndex = 7;
             // 
             // lblDataDeNacimento
@@ -136,7 +136,7 @@
             // 
             this.textBox5.Location = new System.Drawing.Point(12, 230);
             this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(100, 20);
+            this.textBox5.Size = new System.Drawing.Size(153, 20);
             this.textBox5.TabIndex = 9;
             // 
             // lblTipoSanguineo
@@ -163,14 +163,14 @@
             // 
             this.textBox6.Location = new System.Drawing.Point(319, 153);
             this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(100, 20);
+            this.textBox6.Size = new System.Drawing.Size(151, 20);
             this.textBox6.TabIndex = 12;
             // 
             // textBox7
             // 
             this.textBox7.Location = new System.Drawing.Point(317, 191);
             this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(100, 20);
+            this.textBox7.Size = new System.Drawing.Size(153, 20);
             this.textBox7.TabIndex = 13;
             // 
             // lblEmail
@@ -197,7 +197,7 @@
             // 
             this.textBox8.Location = new System.Drawing.Point(317, 230);
             this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(100, 20);
+            this.textBox8.Size = new System.Drawing.Size(153, 20);
             this.textBox8.TabIndex = 16;
             // 
             // lblAlergias
@@ -214,14 +214,14 @@
             // 
             this.textBox9.Location = new System.Drawing.Point(317, 73);
             this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(100, 20);
+            this.textBox9.Size = new System.Drawing.Size(153, 20);
             this.textBox9.TabIndex = 18;
             // 
             // textBox10
             // 
             this.textBox10.Location = new System.Drawing.Point(317, 112);
             this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(100, 20);
+            this.textBox10.Size = new System.Drawing.Size(153, 20);
             this.textBox10.TabIndex = 19;
             // 
             // lblMedicamentos

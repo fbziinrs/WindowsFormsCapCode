@@ -28,13 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox9 = new System.Windows.Forms.TextBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
+            this.txtForenecedor = new System.Windows.Forms.TextBox();
+            this.txtQuantidade = new System.Windows.Forms.TextBox();
             this.lblFornecedor = new System.Windows.Forms.Label();
             this.lblCodigo = new System.Windows.Forms.Label();
             this.lblNome = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtCodigo = new System.Windows.Forms.TextBox();
+            this.txtNome = new System.Windows.Forms.TextBox();
             this.lblQtd = new System.Windows.Forms.Label();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnDeletar = new System.Windows.Forms.Button();
@@ -42,19 +42,19 @@
             this.btnVoltar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // textBox9
+            // txtForenecedor
             // 
-            this.textBox9.Location = new System.Drawing.Point(247, 77);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(100, 20);
-            this.textBox9.TabIndex = 62;
+            this.txtForenecedor.Location = new System.Drawing.Point(247, 77);
+            this.txtForenecedor.Name = "txtForenecedor";
+            this.txtForenecedor.Size = new System.Drawing.Size(140, 20);
+            this.txtForenecedor.TabIndex = 62;
             // 
-            // textBox6
+            // txtQuantidade
             // 
-            this.textBox6.Location = new System.Drawing.Point(247, 116);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(100, 20);
-            this.textBox6.TabIndex = 60;
+            this.txtQuantidade.Location = new System.Drawing.Point(247, 116);
+            this.txtQuantidade.Name = "txtQuantidade";
+            this.txtQuantidade.Size = new System.Drawing.Size(140, 20);
+            this.txtQuantidade.TabIndex = 60;
             // 
             // lblFornecedor
             // 
@@ -86,19 +86,19 @@
             this.lblNome.TabIndex = 57;
             this.lblNome.Text = "Nome";
             // 
-            // textBox2
+            // txtCodigo
             // 
-            this.textBox2.Location = new System.Drawing.Point(22, 116);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 20);
-            this.textBox2.TabIndex = 56;
+            this.txtCodigo.Location = new System.Drawing.Point(22, 116);
+            this.txtCodigo.Name = "txtCodigo";
+            this.txtCodigo.Size = new System.Drawing.Size(136, 20);
+            this.txtCodigo.TabIndex = 56;
             // 
-            // textBox1
+            // txtNome
             // 
-            this.textBox1.Location = new System.Drawing.Point(22, 77);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
-            this.textBox1.TabIndex = 55;
+            this.txtNome.Location = new System.Drawing.Point(22, 77);
+            this.txtNome.Name = "txtNome";
+            this.txtNome.Size = new System.Drawing.Size(136, 20);
+            this.txtNome.TabIndex = 55;
             // 
             // lblQtd
             // 
@@ -114,9 +114,9 @@
             // 
             this.listBox1.BackColor = System.Drawing.Color.Gray;
             this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(0, 271);
+            this.listBox1.Location = new System.Drawing.Point(577, -2);
             this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(803, 186);
+            this.listBox1.Size = new System.Drawing.Size(226, 459);
             this.listBox1.TabIndex = 64;
             // 
             // btnDeletar
@@ -158,13 +158,13 @@
             this.Controls.Add(this.btnPesquisar);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.lblQtd);
-            this.Controls.Add(this.textBox9);
-            this.Controls.Add(this.textBox6);
+            this.Controls.Add(this.txtForenecedor);
+            this.Controls.Add(this.txtQuantidade);
             this.Controls.Add(this.lblFornecedor);
             this.Controls.Add(this.lblCodigo);
             this.Controls.Add(this.lblNome);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtCodigo);
+            this.Controls.Add(this.txtNome);
             this.Name = "FormEstoque";
             this.Text = "FormEstoque";
             this.ResumeLayout(false);
@@ -174,13 +174,13 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox textBox9;
-        private System.Windows.Forms.TextBox textBox6;
+        private System.Windows.Forms.TextBox txtForenecedor;
+        private System.Windows.Forms.TextBox txtQuantidade;
         private System.Windows.Forms.Label lblFornecedor;
         private System.Windows.Forms.Label lblCodigo;
         private System.Windows.Forms.Label lblNome;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtCodigo;
+        private System.Windows.Forms.TextBox txtNome;
         private System.Windows.Forms.Label lblQtd;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnDeletar;

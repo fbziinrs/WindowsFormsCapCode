@@ -32,11 +32,11 @@
             this.lblDatadegeração = new System.Windows.Forms.Label();
             this.lblValidade = new System.Windows.Forms.Label();
             this.lblStatus = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.txtNumero = new System.Windows.Forms.TextBox();
+            this.txtValidade = new System.Windows.Forms.TextBox();
+            this.txtData = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.cboStatus = new System.Windows.Forms.ComboBox();
             this.btnSalvar = new System.Windows.Forms.Button();
             this.btnLimpar = new System.Windows.Forms.Button();
             this.btnCadastrar = new System.Windows.Forms.Button();
@@ -46,6 +46,7 @@
             // lblNúmerodeIdentificação
             // 
             this.lblNúmerodeIdentificação.AutoSize = true;
+            this.lblNúmerodeIdentificação.ForeColor = System.Drawing.Color.White;
             this.lblNúmerodeIdentificação.Location = new System.Drawing.Point(12, 70);
             this.lblNúmerodeIdentificação.Name = "lblNúmerodeIdentificação";
             this.lblNúmerodeIdentificação.Size = new System.Drawing.Size(123, 13);
@@ -55,6 +56,7 @@
             // lblDatadegeração
             // 
             this.lblDatadegeração.AutoSize = true;
+            this.lblDatadegeração.ForeColor = System.Drawing.Color.White;
             this.lblDatadegeração.Location = new System.Drawing.Point(210, 70);
             this.lblDatadegeração.Name = "lblDatadegeração";
             this.lblDatadegeração.Size = new System.Drawing.Size(87, 13);
@@ -64,6 +66,7 @@
             // lblValidade
             // 
             this.lblValidade.AutoSize = true;
+            this.lblValidade.ForeColor = System.Drawing.Color.White;
             this.lblValidade.Location = new System.Drawing.Point(12, 158);
             this.lblValidade.Name = "lblValidade";
             this.lblValidade.Size = new System.Drawing.Size(48, 13);
@@ -73,52 +76,54 @@
             // lblStatus
             // 
             this.lblStatus.AutoSize = true;
+            this.lblStatus.ForeColor = System.Drawing.Color.White;
             this.lblStatus.Location = new System.Drawing.Point(210, 158);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(37, 13);
             this.lblStatus.TabIndex = 3;
             this.lblStatus.Text = "Status";
             // 
-            // textBox1
+            // txtNumero
             // 
-            this.textBox1.Location = new System.Drawing.Point(15, 86);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(157, 20);
-            this.textBox1.TabIndex = 4;
+            this.txtNumero.Location = new System.Drawing.Point(15, 86);
+            this.txtNumero.Name = "txtNumero";
+            this.txtNumero.Size = new System.Drawing.Size(157, 20);
+            this.txtNumero.TabIndex = 4;
             // 
-            // textBox2
+            // txtValidade
             // 
-            this.textBox2.Location = new System.Drawing.Point(15, 174);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(157, 20);
-            this.textBox2.TabIndex = 5;
+            this.txtValidade.Location = new System.Drawing.Point(15, 174);
+            this.txtValidade.Name = "txtValidade";
+            this.txtValidade.Size = new System.Drawing.Size(157, 20);
+            this.txtValidade.TabIndex = 5;
             // 
-            // textBox3
+            // txtData
             // 
-            this.textBox3.Location = new System.Drawing.Point(213, 86);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(158, 20);
-            this.textBox3.TabIndex = 6;
+            this.txtData.Location = new System.Drawing.Point(213, 86);
+            this.txtData.Name = "txtData";
+            this.txtData.Size = new System.Drawing.Size(158, 20);
+            this.txtData.TabIndex = 6;
             // 
             // listBox1
             // 
+            this.listBox1.BackColor = System.Drawing.Color.Gray;
             this.listBox1.FormattingEnabled = true;
             this.listBox1.Location = new System.Drawing.Point(576, 0);
             this.listBox1.Name = "listBox1";
             this.listBox1.Size = new System.Drawing.Size(226, 459);
             this.listBox1.TabIndex = 8;
             // 
-            // comboBox1
+            // cboStatus
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Items.AddRange(new object[] {
+            this.cboStatus.FormattingEnabled = true;
+            this.cboStatus.Items.AddRange(new object[] {
             "Ativo",
             "Inativo ",
             "Expirado"});
-            this.comboBox1.Location = new System.Drawing.Point(213, 172);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(158, 21);
-            this.comboBox1.TabIndex = 9;
+            this.cboStatus.Location = new System.Drawing.Point(213, 172);
+            this.cboStatus.Name = "cboStatus";
+            this.cboStatus.Size = new System.Drawing.Size(158, 21);
+            this.cboStatus.TabIndex = 9;
             // 
             // btnSalvar
             // 
@@ -167,18 +172,17 @@
             this.Controls.Add(this.btnSalvar);
             this.Controls.Add(this.btnLimpar);
             this.Controls.Add(this.btnCadastrar);
-            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.cboStatus);
             this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtData);
+            this.Controls.Add(this.txtValidade);
+            this.Controls.Add(this.txtNumero);
             this.Controls.Add(this.lblStatus);
             this.Controls.Add(this.lblValidade);
             this.Controls.Add(this.lblDatadegeração);
             this.Controls.Add(this.lblNúmerodeIdentificação);
             this.Name = "FormQRcodes";
             this.Text = "FormQRcodes";
-
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -190,11 +194,11 @@
         private System.Windows.Forms.Label lblDatadegeração;
         private System.Windows.Forms.Label lblValidade;
         private System.Windows.Forms.Label lblStatus;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox txtNumero;
+        private System.Windows.Forms.TextBox txtValidade;
+        private System.Windows.Forms.TextBox txtData;
         private System.Windows.Forms.ListBox listBox1;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox cboStatus;
         private System.Windows.Forms.Button btnSalvar;
         private System.Windows.Forms.Button btnLimpar;
         private System.Windows.Forms.Button btnCadastrar;

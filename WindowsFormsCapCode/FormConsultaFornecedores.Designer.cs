@@ -30,8 +30,8 @@
         {
             this.lblCNPJ = new System.Windows.Forms.Label();
             this.lblNome = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNome = new System.Windows.Forms.TextBox();
+            this.txtCNPJ = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnDeletar = new System.Windows.Forms.Button();
             this.btnPesquisar = new System.Windows.Forms.Button();
@@ -58,19 +58,19 @@
             this.lblNome.TabIndex = 27;
             this.lblNome.Text = "Nome";
             // 
-            // textBox2
+            // txtNome
             // 
-            this.textBox2.Location = new System.Drawing.Point(24, 132);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 20);
-            this.textBox2.TabIndex = 26;
+            this.txtNome.Location = new System.Drawing.Point(24, 132);
+            this.txtNome.Name = "txtNome";
+            this.txtNome.Size = new System.Drawing.Size(176, 20);
+            this.txtNome.TabIndex = 26;
             // 
-            // textBox1
+            // txtCNPJ
             // 
-            this.textBox1.Location = new System.Drawing.Point(24, 96);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
-            this.textBox1.TabIndex = 25;
+            this.txtCNPJ.Location = new System.Drawing.Point(24, 96);
+            this.txtCNPJ.Name = "txtCNPJ";
+            this.txtCNPJ.Size = new System.Drawing.Size(176, 20);
+            this.txtCNPJ.TabIndex = 25;
             // 
             // listBox1
             // 
@@ -121,8 +121,8 @@
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.lblCNPJ);
             this.Controls.Add(this.lblNome);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNome);
+            this.Controls.Add(this.txtCNPJ);
             this.Name = "FormConsultaFornecedores";
             this.Text = "FormConsultaFornecedores";
             this.ResumeLayout(false);
@@ -134,8 +134,8 @@
 
         private System.Windows.Forms.Label lblCNPJ;
         private System.Windows.Forms.Label lblNome;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNome;
+        private System.Windows.Forms.TextBox txtCNPJ;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnDeletar;
         private System.Windows.Forms.Button btnPesquisar;

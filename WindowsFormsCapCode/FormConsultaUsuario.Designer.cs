@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             this.lblNome = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNome = new System.Windows.Forms.TextBox();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.btnDeletar = new System.Windows.Forms.Button();
             this.btnPesquisar = new System.Windows.Forms.Button();
             this.btnVoltar = new System.Windows.Forms.Button();
-            this.textBox6 = new System.Windows.Forms.TextBox();
+            this.txtCPF = new System.Windows.Forms.TextBox();
             this.lblCPF = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
@@ -48,12 +48,12 @@
             this.lblNome.TabIndex = 59;
             this.lblNome.Text = "Nome";
             // 
-            // textBox1
+            // txtNome
             // 
-            this.textBox1.Location = new System.Drawing.Point(12, 99);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(176, 20);
-            this.textBox1.TabIndex = 58;
+            this.txtNome.Location = new System.Drawing.Point(12, 99);
+            this.txtNome.Name = "txtNome";
+            this.txtNome.Size = new System.Drawing.Size(176, 20);
+            this.txtNome.TabIndex = 58;
             // 
             // listBox1
             // 
@@ -92,12 +92,12 @@
             this.btnVoltar.UseVisualStyleBackColor = true;
             this.btnVoltar.Click += new System.EventHandler(this.btnVoltar_Click);
             // 
-            // textBox6
+            // txtCPF
             // 
-            this.textBox6.Location = new System.Drawing.Point(12, 146);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(176, 20);
-            this.textBox6.TabIndex = 79;
+            this.txtCPF.Location = new System.Drawing.Point(12, 146);
+            this.txtCPF.Name = "txtCPF";
+            this.txtCPF.Size = new System.Drawing.Size(176, 20);
+            this.txtCPF.TabIndex = 79;
             // 
             // lblCPF
             // 
@@ -115,14 +115,14 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(62)))), ((int)(((byte)(84)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.textBox6);
+            this.Controls.Add(this.txtCPF);
             this.Controls.Add(this.lblCPF);
             this.Controls.Add(this.btnVoltar);
             this.Controls.Add(this.btnDeletar);
             this.Controls.Add(this.btnPesquisar);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.lblNome);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNome);
             this.Name = "FormConsultaUsuario";
             this.Text = "FormConsulta";
             this.ResumeLayout(false);
@@ -133,12 +133,12 @@
         #endregion
 
         private System.Windows.Forms.Label lblNome;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNome;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button btnDeletar;
         private System.Windows.Forms.Button btnPesquisar;
         private System.Windows.Forms.Button btnVoltar;
-        private System.Windows.Forms.TextBox textBox6;
+        private System.Windows.Forms.TextBox txtCPF;
         private System.Windows.Forms.Label lblCPF;
     }
 }

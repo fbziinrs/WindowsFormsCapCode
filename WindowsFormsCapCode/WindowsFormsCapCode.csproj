@@ -182,5 +182,8 @@
   <ItemGroup>
     <None Include="Resources\ChatGPT Image 13 de nov. de 2025, 17_04_09 1.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imagem-removebg-preview.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
