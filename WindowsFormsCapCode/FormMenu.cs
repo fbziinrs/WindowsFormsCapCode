@@ -24,8 +24,8 @@ namespace WindowsFormsCapCode
         }
         private void fornecedoresToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            FormEstoque formEstoque = new FormEstoque();
-            formEstoque.ShowDialog();
+            FormFornecedores formfornecedores = new FormFornecedores();
+            formfornecedores.ShowDialog();
         }
         private void produtoToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -77,6 +77,11 @@ namespace WindowsFormsCapCode
         {
             FormConsultaFornecedores formConsultaFornecedores = new FormConsultaFornecedores();
             formConsultaFornecedores.ShowDialog();
+        }
+
+        private void FormMenu_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

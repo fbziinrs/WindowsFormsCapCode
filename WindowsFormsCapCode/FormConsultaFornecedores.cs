@@ -21,5 +21,7 @@ namespace WindowsFormsCapCode
         {
             this.Close();
         }
+
+        
     }
 }
